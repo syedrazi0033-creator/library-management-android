@@ -1,0 +1,11 @@
+<resources>
+    <color name="ink">#172A36</color>
+    <color name="ink_soft">#52636D</color>
+    <color name="paper">#F6F7F2</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="green">#176B55</color>
+    <color name="green_dark">#105642</color>
+    <color name="green_pale">#E1F0E9</color>
+    <color name="line">#E0E7E1</color>
+    <color name="gold">#E9B96E</color>
+</resources>

@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">ShelfWise</string>
+    <string name="login_title">Your library, thoughtfully organized.</string>
+    <string name="login_subtitle">Sign in to pick up where you left off.</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="sign_in">Sign in</string>
+    <string name="create_account">Create an account</string>
+    <string name="register_title">Start your personal library</string>
+    <string name="confirm_password">Confirm password</string>
+    <string name="create_account_action">Create account</string>
+</resources>

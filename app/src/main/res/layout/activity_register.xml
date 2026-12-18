@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/paper" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+        android:gravity="center_vertical" android:orientation="vertical" android:padding="28dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/register_title" android:textColor="@color/ink" android:textSize="28sp"
+            android:textStyle="bold" />
+        <EditText android:id="@+id/username" android:layout_width="match_parent" android:layout_height="56dp"
+            android:layout_marginTop="26dp" android:hint="@string/username" android:inputType="text"
+            android:paddingHorizontal="14dp" android:singleLine="true" android:background="@color/surface" />
+        <EditText android:id="@+id/password" android:layout_width="match_parent" android:layout_height="56dp"
+            android:layout_marginTop="12dp" android:hint="@string/password" android:inputType="textPassword"
+            android:paddingHorizontal="14dp" android:singleLine="true" android:background="@color/surface" />
+        <EditText android:id="@+id/confirm_password" android:layout_width="match_parent" android:layout_height="56dp"
+            android:layout_marginTop="12dp" android:hint="@string/confirm_password" android:inputType="textPassword"
+            android:paddingHorizontal="14dp" android:singleLine="true" android:background="@color/surface" />
+        <Button android:id="@+id/register_button" android:layout_width="match_parent" android:layout_height="56dp"
+            android:layout_marginTop="22dp" android:text="@string/create_account_action"
+            android:textColor="@color/surface" android:backgroundTint="@color/green" />
+    </LinearLayout>
+</ScrollView>
